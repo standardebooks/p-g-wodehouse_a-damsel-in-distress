@@ -31,12 +31,12 @@
 		<dc:title id="title">A Damsel in Distress</dc:title>
 		<meta property="file-as" refines="#title">Damsel in Distress, A</meta>
 		<dc:subject id="subject-1">Humorous stories</dc:subject>
-		<dc:subject id="subject-2">Nobility--Fiction</dc:subject>
-		<dc:subject id="subject-3">Nobility--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062975</meta>
+		<dc:subject id="subject-2">Nobility--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008108192</meta>
+		<dc:subject id="subject-3">Nobility--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2010103775</meta>
 		<meta property="schema:genre">Comedy</meta>
